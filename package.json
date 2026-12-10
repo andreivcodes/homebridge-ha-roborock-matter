@@ -38,7 +38,7 @@
     "prepublishOnly": "npm run lint && npm test"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
